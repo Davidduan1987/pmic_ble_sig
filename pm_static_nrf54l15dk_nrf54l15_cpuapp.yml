@@ -1,0 +1,10 @@
+memfault_coredump_partition:
+  address: 0x155000
+  end_address: 0x165000
+  placement:
+    align:
+      start: 0x1000
+    before:
+    - end
+  region: flash_primary
+  size: 0x10000
